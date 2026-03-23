@@ -1,0 +1,62 @@
+body {
+     font-family: Arial; 
+    }
+.hero h1 
+{ 
+    font-size: 48px; font-weight: bold;
+
+}
+.hero span 
+{ 
+    color: #ff6b3d; 
+}
+
+.btn-orange {
+  background: #ff6b3d;
+  color: white;
+  border-radius: 8px;
+}
+
+
+.section-title span 
+{
+     color: #ff6b3d; 
+}
+
+.subscribe {
+  background: #ff6b3d;
+  color: white;
+  border-radius: 20px;
+  padding: 40px;
+}
+img{
+  max-width: 100%;
+  height:auto;
+}
+
+footer {
+  background: #f8f9fa;
+}
+/* 📱 Mobile (≤768px) */
+@media (max-width: 768px) 
+{
+  .card {
+    margin-bottom: 20px;
+  }
+}
+
+/* 📲 Tablet (769px - 1024px) */
+@media (min-width: 769px) and (max-width: 1024px)
+ {
+  .card {
+    margin-bottom: 20px;
+  }
+}
+
+/* 💻 Desktop (>1024px) */
+@media (min-width: 1025px) 
+{
+  .card {
+    margin-bottom: 20px;
+  }
+}
